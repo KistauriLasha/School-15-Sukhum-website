@@ -3,50 +3,62 @@
 
 @custom-variant dark (&:is(.dark *));
 
-/* обновление темы на строгий академический стиль для школы */
+/* Тема в стиле фасада Школы №15 г. Сухум: белый фасад, кобальтовый синий и архитектурный серый */
 :root {
-  --background: oklch(0.98 0 0);
-  --foreground: oklch(0.2 0.02 250);
-  --card: oklch(1 0 0);
-  --card-foreground: oklch(0.2 0.02 250);
-  --popover: oklch(1 0 0);
-  --popover-foreground: oklch(0.2 0.02 250);
-  --primary: oklch(0.35 0.1 250);
-  --primary-foreground: oklch(0.98 0 0);
-  --secondary: oklch(0.92 0.01 250);
-  --secondary-foreground: oklch(0.25 0.02 250);
-  --muted: oklch(0.94 0.01 250);
-  --muted-foreground: oklch(0.5 0.02 250);
-  --accent: oklch(0.5 0.12 30);
-  --accent-foreground: oklch(0.98 0 0);
-  --destructive: oklch(0.577 0.245 27.325);
-  --destructive-foreground: oklch(0.98 0 0);
-  --border: oklch(0.88 0.01 250);
-  --input: oklch(0.88 0.01 250);
-  --ring: oklch(0.5 0.1 250);
-  --radius: 0.5rem;
+  --background: #ffffff;
+  --foreground: #142030;
+  --card: #ffffff;
+  --card-foreground: #142030;
+  --popover: #ffffff;
+  --popover-foreground: #142030;
+  --primary: #0052a5;
+  --primary-foreground: #ffffff;
+  --secondary: #e8ecef;
+  --secondary-foreground: #1b2838;
+  --muted: #f2f4f7;
+  --muted-foreground: #5c6672;
+  --accent: #a8b0b8;
+  --accent-foreground: #142030;
+  --destructive: #dc2626;
+  --destructive-foreground: #ffffff;
+  --border: #d4dae0;
+  --input: #d4dae0;
+  --ring: #0052a5;
+  --school-blue: #0052a5;
+  --school-blue-dark: #003e7e;
+  --school-blue-light: #1e6fc2;
+  --school-grey: #a8b0b8;
+  --school-grey-light: #e8ecef;
+  --school-grey-dark: #6b7480;
+  --radius: 0.25rem;
 }
 
 .dark {
-  --background: oklch(0.15 0.02 250);
-  --foreground: oklch(0.95 0 0);
-  --card: oklch(0.18 0.02 250);
-  --card-foreground: oklch(0.95 0 0);
-  --popover: oklch(0.18 0.02 250);
-  --popover-foreground: oklch(0.95 0 0);
-  --primary: oklch(0.65 0.12 250);
-  --primary-foreground: oklch(0.15 0.02 250);
-  --secondary: oklch(0.25 0.02 250);
-  --secondary-foreground: oklch(0.95 0 0);
-  --muted: oklch(0.25 0.02 250);
-  --muted-foreground: oklch(0.65 0.01 250);
-  --accent: oklch(0.6 0.15 30);
-  --accent-foreground: oklch(0.15 0.02 250);
-  --destructive: oklch(0.5 0.2 27);
-  --destructive-foreground: oklch(0.95 0 0);
-  --border: oklch(0.25 0.02 250);
-  --input: oklch(0.25 0.02 250);
-  --ring: oklch(0.5 0.1 250);
+  --background: #0d1520;
+  --foreground: #f1f5f9;
+  --card: #131e2c;
+  --card-foreground: #f1f5f9;
+  --popover: #131e2c;
+  --popover-foreground: #f1f5f9;
+  --primary: #2a7dd4;
+  --primary-foreground: #ffffff;
+  --secondary: #1e2937;
+  --secondary-foreground: #e2e8f0;
+  --muted: #182332;
+  --muted-foreground: #9aa5b1;
+  --accent: #4b5563;
+  --accent-foreground: #f8fafc;
+  --destructive: #ef4444;
+  --destructive-foreground: #ffffff;
+  --border: #2a3748;
+  --input: #2a3748;
+  --ring: #3b8ee0;
+  --school-blue: #1d6ec2;
+  --school-blue-dark: #004691;
+  --school-blue-light: #4a9ae9;
+  --school-grey: #4d5866;
+  --school-grey-light: #1e2a38;
+  --school-grey-dark: #8a95a3;
 }
 
 @theme inline {
@@ -71,14 +83,20 @@
   --color-border: var(--border);
   --color-input: var(--input);
   --color-ring: var(--ring);
+  --color-school-blue: var(--school-blue);
+  --color-school-blue-dark: var(--school-blue-dark);
+  --color-school-blue-light: var(--school-blue-light);
+  --color-school-grey: var(--school-grey);
+  --color-school-grey-light: var(--school-grey-light);
+  --color-school-grey-dark: var(--school-grey-dark);
   --color-chart-1: var(--chart-1);
   --color-chart-2: var(--chart-2);
   --color-chart-3: var(--chart-3);
   --color-chart-4: var(--chart-4);
   --color-chart-5: var(--chart-5);
-  --radius-sm: calc(var(--radius) - 4px);
-  --radius-md: calc(var(--radius) - 2px);
-  --radius-lg: var(--radius);
+  --radius-sm: calc(var(--radius) - 2px);
+  --radius-md: var(--radius);
+  --radius-lg: calc(var(--radius) + 2px);
   --radius-xl: calc(var(--radius) + 4px);
   --color-sidebar: var(--sidebar);
   --color-sidebar-foreground: var(--sidebar-foreground);
@@ -97,4 +115,22 @@
   body {
     @apply bg-background text-foreground;
   }
+}
+
+/* Архитектурный ритм фасада школы: белый фон + синие и серые квадратные/прямоугольные блоки */
+.facade-plinth {
+  height: 10px;
+  background-color: var(--school-blue);
+}
+
+.facade-mosaic {
+  display: inline-grid;
+  grid-template-columns: repeat(4, 10px);
+  gap: 3px;
+}
+
+.facade-mosaic > span {
+  display: block;
+  width: 10px;
+  height: 10px;
 }
