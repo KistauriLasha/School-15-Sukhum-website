@@ -19,8 +19,12 @@ export default function RegisterPage() {
     <div className="min-h-screen flex flex-col">
       <Header />
       <main className="flex-1 flex items-center justify-center p-4 bg-muted/20">
-        <Card className="w-full max-w-md shadow-lg border-border/50">
-          <CardHeader className="space-y-1">
+        <Card className="relative w-full max-w-md shadow-md border-2 border-border rounded-sm overflow-hidden pt-0">
+          <div className="flex h-2 w-full" aria-hidden="true">
+            <span className="flex-1 bg-school-blue" />
+            <span className="w-16 bg-school-grey" />
+          </div>
+          <CardHeader className="space-y-1 pt-6">
             <CardTitle className="text-2xl font-bold text-center">Регистрация</CardTitle>
             <CardDescription className="text-center">
               Создайте аккаунт, чтобы получить доступ к дополнительным функциям
